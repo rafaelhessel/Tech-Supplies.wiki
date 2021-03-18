@@ -3,12 +3,12 @@
 A Tech Supplies é uma empresa que vende e entrega itens diversos relacionados à tecnologia. Facilitando a vida de quem quer comprar qualquer eletrônico.
 
 ## Composta por: <br>
-Matheus Ryoji Teranishi
+Matheus Ryoji Teranishi <br>
 TIA:32031645 <br>
-Rafael Hessel Sichetti 
+Rafael Hessel Sichetti <br> 
 TIA:32055897 <br>
-Raphael Freitas Nogueira de Souza 
-TIA:32038577
+Raphael Freitas Nogueira de Souza <br>
+TIA:32038577 <br>
 
 
 ### Diagrama de atividades: [diagramaAtiv.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6166803/diagramaAtiv.pdf)
