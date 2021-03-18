@@ -2,7 +2,7 @@
 
 A Tech Supplies é uma empresa que vende e entrega itens diversos relacionados à tecnologia. Facilitando a vida de quem quer comprar qualquer eletrônico.
 
-## Composta por: 
+### Composta por: 
 Matheus Ryoji Teranishi
 TIA:32031645
 Rafael Hessel Sichetti
