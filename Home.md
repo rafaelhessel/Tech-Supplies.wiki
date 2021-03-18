@@ -4,10 +4,10 @@ A Tech Supplies Ã© uma empresa que vende e entrega itens diversos relacionados Ã
 
 ## Composta por: <br>
 Matheus Ryoji Teranishi
-TIA:32031645
-Rafael Hessel Sichetti <br>
-TIA:32055897
-Raphael Freitas Nogueira de Souza <br>
+TIA:32031645 <br>
+Rafael Hessel Sichetti 
+TIA:32055897 <br>
+Raphael Freitas Nogueira de Souza 
 TIA:32038577
 
 
