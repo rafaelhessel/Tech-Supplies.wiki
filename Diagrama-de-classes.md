@@ -1,1 +1,1 @@
-### Diagrama de classes: 
+### Diagrama de classes: [diagrama de classe tech supplies.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6344532/diagrama.de.classe.tech.supplies.pdf)
