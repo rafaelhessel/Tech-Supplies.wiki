@@ -23,6 +23,6 @@ TIA:32038577 <br>
 <br>
 
 ## Modelo de Análise - Telas e navegação
-### Wire-frame completo: ![wire-frame](https://user-images.githubusercontent.com/80213945/115168572-d76ed880-a091-11eb-8f03-10f561e0c623.png)
+### Wire-frame completo: ![wire-frame](https://user-images.githubusercontent.com/80213945/115476170-afa97d00-a217-11eb-998f-5d78d1d316e1.png)
 
-### PDF das paginas do wire-frame: [wire-frame.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6332604/wire-frame.pdf)
+### Paginas do wire-frame separadas: [wire-frame.docx](https://github.com/rafaelhessel/Tech-Supplies/files/6347179/wire-frame.docx)
