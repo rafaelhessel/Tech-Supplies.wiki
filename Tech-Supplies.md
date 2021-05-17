@@ -26,3 +26,13 @@ TIA:32038577 <br>
 ### Paginas do wire-frame separadas: [wire-frame.docx](https://github.com/rafaelhessel/Tech-Supplies/files/6347179/wire-frame.docx)
 
 ### Wire-frame completo: ![wire-frame](https://user-images.githubusercontent.com/80213945/115476170-afa97d00-a217-11eb-998f-5d78d1d316e1.png)
+<br>
+<br>
+
+## Modelo de Análise - Casos de Uso
+### Diagrama de casos de uso: [diagramaCasosUsoTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6490306/diagramaCasosUsoTech.pdf)
+<br>
+<br>
+
+## Diagrama de sequência inicial
+### Diagramas de sequência: [DiagramasSequenciaTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6490303/DiagramasSequenciaTech.pdf)
