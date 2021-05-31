@@ -18,7 +18,8 @@ TIA:32038577 <br>
 <br>
 
 ## Modelo de Negócios - Domínio
-### Diagrama de classes de domínio: [diagrama de classe tech supplies.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6344532/diagrama.de.classe.tech.supplies.pdf)
+### Diagrama de classes de domínio: [diagrama de classe tech supplies.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6567206/diagrama.de.classe.tech.supplies.pdf)
+
 <br>
 <br>
 
@@ -30,9 +31,9 @@ TIA:32038577 <br>
 <br>
 
 ## Modelo de Análise - Casos de Uso
-### Diagrama de casos de uso: [diagramaCasosUsoTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6490306/diagramaCasosUsoTech.pdf)
+### Diagrama de casos de uso: [diagramaCasosUsoTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6567205/diagramaCasosUsoTech.pdf)
 <br>
 <br>
 
-## Diagrama de sequência inicial
-### Diagramas de sequência: [DiagramasSequenciaTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6490303/DiagramasSequenciaTech.pdf)
+## Modelo de Projeto - Diagrama de Sequencia para cada cenário de caso de uso especificado e Diagrama de classes de projeto
+### Diagramas de sequência: [DiagramasSequenciaTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6567209/DiagramasSequenciaTech.pdf)
