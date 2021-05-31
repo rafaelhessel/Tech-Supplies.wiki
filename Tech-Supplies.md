@@ -35,5 +35,5 @@ TIA:32038577 <br>
 <br>
 <br>
 
-## Modelo de Projeto - Diagrama de Sequencia para cada cenário de caso de uso especificado e Diagrama de classes de projeto
+## Modelo de Projeto - Diagrama de Sequencia para cada cenário de caso de uso especificado
 ### Diagramas de sequência: [DiagramasSequenciaTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6567209/DiagramasSequenciaTech.pdf)
