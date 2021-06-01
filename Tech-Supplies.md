@@ -37,3 +37,8 @@ TIA:32038577 <br>
 
 ## Modelo de Projeto - Diagrama de Sequencia para cada cenário de caso de uso especificado
 ### Diagramas de sequência: [DiagramasSequenciaTech.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6567209/DiagramasSequenciaTech.pdf)
+<br>
+<br>
+
+## Modelo de projeto - Nível de componente
+### Diagrama de Pacotes e Diagrama de componentes: [diagramaPacotesEComponentes.pdf](https://github.com/rafaelhessel/Tech-Supplies/files/6573085/diagramaPacotesEComponentes.pdf)
